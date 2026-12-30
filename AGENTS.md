@@ -1,15 +1,8 @@
-# Agent working agreement
-
-Run `npm test` before and after each change. Run `npm run demo` to see the synthetic journey.
-
-## Scope
-- One ticket = one observable outcome. Read templates/task.md first.
-- No production access, credentials, migrations, new dependencies or broad refactors without explicit approval.
-- Never infer identity, permissions or unknown timestamps. Fail closed.
-- Reuse the canonical record lookup and existing UI components.
-
-## Evidence required
-- Report changed files, commands and actual outcomes.
-- Include a failing-then-passing regression test when fixing a bug.
-- Separate observations, hypotheses and missing evidence.
-- Stop and ask for review before release. Green unit tests are not production acceptance.
+# Start here — operating contract
+Read README.md, docs/architecture.md and project.policy.json. Choose one task using .github/ISSUE_TEMPLATE/task.md. Record scope, acceptance and stop condition. Run npm run check before and after each change.
+- One active task branch; reuse existing domain logic and UI components.
+- Keep secrets out of prompts, commits and logs; synthetic fixtures only.
+- Never guess tenant, identity, permission or unknown dates.
+- No production access, real data, auth/schema changes or dependencies without human approval.
+- Include test evidence, files changed, hypotheses and missing evidence. Ask for review; do not merge or deploy. Green tests are not user acceptance.
+See .agents/skills/review-pr/SKILL.md for review steps.

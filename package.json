@@ -1,1 +1,1 @@
-{"name":"ai-saas-field-guide","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test","demo":"node src/demo.mjs"},"engines":{"node":">=22"}}
+{"name":"ai-saas-field-guide","version":"2.0.0","private":true,"type":"module","license":"MIT","scripts":{"test":"node --test","demo":"node src/demo.mjs","preflight":"node scripts/preflight.mjs","check":"npm test && npm run preflight","dev":"nuxt dev","build":"nuxt build"},"engines":{"node":">=22"},"dependencies":{"nuxt":"^4.0.0","vue":"^3.5.0","vue-router":"^4.5.0"}}
